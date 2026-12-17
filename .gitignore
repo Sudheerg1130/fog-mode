@@ -28,3 +28,15 @@ __pycache__/
 *.py[cod]
 .env
 .env.*
+
+# AWS SAM generated build files
+.aws-sam/
+
+# Python virtual environments
+venv/
+.venv/
+
+# Coverage and test cache
+.pytest_cache/
+.coverage
+htmlcov/
